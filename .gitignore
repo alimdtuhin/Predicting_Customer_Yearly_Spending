@@ -1,0 +1,9 @@
+.venv/
+.conda/
+data/*
+!data/README.md
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.docx
+.DS_Store
